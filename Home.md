@@ -15,24 +15,24 @@
     <td>27735731</td>
   </tr>
   <tr>
-    <td>?</td>
-    <td>Dina</td> 
-    <td>?</td>
+    <td>croumeliotis</td>
+    <td>Dina Roumeliotis</td> 
+    <td>40002536</td>
   </tr>
   <tr>
-    <td>?</td>
-    <td>Will 'Sparkles' Bergamin</td> 
-    <td>?</td>
+    <td>williambergamin</td>
+    <td>William 'Sparkles' Bergamin</td> 
+    <td>40026727</td>
   </tr>
   <tr>
-    <td>?</td>
+    <td>jnchengtarantino</td>
     <td>John-Nicholas Cheng-Tarantino</td> 
     <td>?</td>
   </tr>
   <tr>
-    <td>?</td>
-    <td>Yasmine Ghoussemi</td> 
-    <td>?</td>
+    <td>yasminegha</td>
+    <td>Yasmine Ghassemi</td> 
+    <td>40028336</td>
   </tr>
   <tr>
     <td>?</td>
