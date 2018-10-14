@@ -1,0 +1,2 @@
+Fall 2018, ELEC/COEN 390 - Engineering Team Design Project
+[Concordia University](https://www.concordia.ca/), [Gina Cody School of Engineering and Computer Science](https://www.concordia.ca/ginacody.html)
