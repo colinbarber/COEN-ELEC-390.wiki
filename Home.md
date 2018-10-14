@@ -1,5 +1,11 @@
 This project aims to create a mobile application-based laser tag system for 2 or more players. 
 
+### Design
+
+![image](https://user-images.githubusercontent.com/29033135/46921913-84eb6780-cfcf-11e8-99eb-fe53093a8ba5.png)
+![image](https://user-images.githubusercontent.com/29033135/46921924-b19f7f00-cfcf-11e8-9799-0d9bb3b5b685.png)
+![image](https://user-images.githubusercontent.com/29033135/46921930-c419b880-cfcf-11e8-8f9a-991647adf297.png)
+
 ### Team Members
 
 ***
