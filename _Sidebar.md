@@ -1,2 +1,8 @@
 * [Home](https://github.com/colinbarber/COEN-ELEC-390/wiki)
 * [Team Members](https://github.com/colinbarber/COEN-ELEC-390/wiki#team-members)
+* [Design](https://github.com/colinbarber/COEN-ELEC-390/wiki#design)
+* [System](https://github.com/colinbarber/COEN-ELEC-390/wiki#system-architecture)
+* [Hardware](https://github.com/colinbarber/COEN-ELEC-390/wiki#hardware-architecture)
+* [Software](https://github.com/colinbarber/COEN-ELEC-390/wiki#software-architecture)
+* [Class Diagrams](https://github.com/colinbarber/COEN-ELEC-390/wiki#class-diagrams)
+* [Use Cases](https://github.com/colinbarber/COEN-ELEC-390/wiki#use-cases)
