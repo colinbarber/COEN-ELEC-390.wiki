@@ -1,4 +1,4 @@
-## Welcome to the wiki for Tag You're Lit - Smart Laser Tag System!
+## Welcome to the project wiki!
 
 ***
 
