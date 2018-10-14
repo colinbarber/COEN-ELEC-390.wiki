@@ -1,7 +1,3 @@
-## Welcome to the project wiki!
-
-***
-
 This project aims to create a mobile application-based laser tag system for 2 or more players. 
 
 ### Team Members
