@@ -1,5 +1,10 @@
-### Team Members
+## Welcome to the wiki for Tag You're Lit - Smart Laser Tag System!
 
+***
+
+This project aims to create a mobile application-based laser tag system for 2 or more players. 
+
+### Team Members
 
 ***
 
