@@ -1,4 +1,5 @@
 This project aims to create a mobile application-based laser tag system for 2 or more players. 
+<br>
 
 ### Design
 
@@ -7,41 +8,46 @@ This project aims to create a mobile application-based laser tag system for 2 or
 ![image](https://user-images.githubusercontent.com/29033135/46921913-84eb6780-cfcf-11e8-99eb-fe53093a8ba5.png)
 ![image](https://user-images.githubusercontent.com/29033135/46921924-b19f7f00-cfcf-11e8-9799-0d9bb3b5b685.png)
 ![image](https://user-images.githubusercontent.com/29033135/46921930-c419b880-cfcf-11e8-8f9a-991647adf297.png)
+<br>
 
 ### System Architecture
 
 ***
 
 ![image](https://user-images.githubusercontent.com/29033135/46921951-13f87f80-cfd0-11e8-9ef7-436e948d53fa.png)
+<br>
 
 ### Hardware Architecture
 
 ***
 
 TBD
+<br>
 
 ### Software Architecture
 
 ***
 
-**User/Login Creation**
+**User/Login Creation**<br>
 ![image](https://user-images.githubusercontent.com/29033135/46921973-4609e180-cfd0-11e8-8639-c9e715e8391c.png)<br>
 
-**Team Creation**
+**Team Creation**<br>
 ![image](https://user-images.githubusercontent.com/29033135/46921980-5ae67500-cfd0-11e8-8623-471956a6c095.png)<br>
 
-**Finding A Match**
+**Finding A Match**<br>
 ![image](https://user-images.githubusercontent.com/29033135/46921986-689bfa80-cfd0-11e8-8abb-5dda92b48505.png)<br>
 
-**Sensor Detects Hit**
+**Sensor Detects Hit**<br>
 ![image](https://user-images.githubusercontent.com/29033135/46922004-76ea1680-cfd0-11e8-9f87-8fd2a4c218e7.png)<br>
+<br>
 
 ### Class Diagrams
 
 ***
 
-**User/Login Creation**
+**User/Login Creation**<br>
 ![image](https://user-images.githubusercontent.com/29033135/46922027-c0d2fc80-cfd0-11e8-856f-19a2f17239f5.png)<br>
+<br>
 
 ### Use Cases
 
@@ -54,7 +60,7 @@ TBD
 ●	Use Case 2: Phone interaction with Gun, once a match has started the phone will need to interact with the gun to keep track of statistics on the player, the gun will need to be paralyzed if the user if shot.
 
 ●	Use Case 3: Interaction of the phone, sensor and database. Once the sensor detects that it has been hit it must communicate with the phone to keep track of which gun interacted with it. Then the phone must disable the gun (for a limited time) and store this information in the database so that other users can access the data and keep up with their scores.	
-
+<br>
 
 ### Team Members
 
