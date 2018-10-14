@@ -42,6 +42,7 @@ This project aims to create a mobile application-based laser tag system for 2 or
     <td>40029114</td>
   </tr>
 </table>
+<br>
 
 ### Design
 
