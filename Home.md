@@ -104,3 +104,7 @@ _**User/Login Creation**_<br>
 
 ●	_Use Case 3:_ Interaction of the phone, sensor and database. Once the sensor detects that it has been hit it must communicate with the phone to keep track of which gun interacted with it. Then the phone must disable the gun (for a limited time) and store this information in the database so that other users can access the data and keep up with their scores.	
 <br><br>
+
+***
+
+[Naming Conventions](https://github.com/colinbarber/COEN-ELEC-390/wiki/Naming-Conventions)
