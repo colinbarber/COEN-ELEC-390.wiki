@@ -107,4 +107,4 @@ _**User/Login Creation**_<br>
 
 ***
 
-[Naming Conventions](https://github.com/colinbarber/COEN-ELEC-390/wiki/Naming-Conventions)
+### Naming Conventions: [Link](https://github.com/colinbarber/COEN-ELEC-390/wiki/Naming-Conventions)
