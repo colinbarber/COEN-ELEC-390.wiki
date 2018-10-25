@@ -1,9 +1,5 @@
 **Minutes**<br />
-Colin: Our project was not approved.
-
-Constantina: We're already halfway through Sprint 1. We have to come up with a new proposal ASAP,
-
-Colin: I think it's more the fact that there aren't many different functions within the app. We were rejected because it simply monitors the game.
+Colin: Our project was not approved. I think it's more the fact that there aren't many different functions within the app. We were rejected because it simply monitors the game.
 
 Yasmine: I think if we emphasized how the app monitors scores, points, connects user together via bluetooth, etc we should be alright.
 
