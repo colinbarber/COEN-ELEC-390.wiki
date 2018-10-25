@@ -108,3 +108,5 @@ _**User/Login Creation**_<br>
 ***
 
 ### Naming Conventions: [Link](https://github.com/colinbarber/COEN-ELEC-390/wiki/Naming-Conventions)
+
+### Meetings: [Link](https://github.com/colinbarber/COEN-ELEC-390/wiki/Scrum-Meetings)
