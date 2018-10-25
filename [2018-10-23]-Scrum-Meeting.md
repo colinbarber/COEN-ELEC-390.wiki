@@ -1,12 +1,16 @@
 **Minutes**<br />
-Alex:
+Alex & John-Nicholas: Sensors for new project proposal have been selected and ordered.
 
-Colin:
+Alex: I will create the new block diagram for the proposal.
 
-Constantina:
+John-Nicholas: Creating a slack to facilitate communication.
 
-John-Nicholas:
+William: I am finishing the prototypes now for the proposal.
 
-William:
+Constantina: Drafting the introduction/proposal for the new project.
 
-Yasmine:
+Colin: Sprint 1 backlog is completely done. I will submit the new proposal right now.
+
+Yasmine: New name suggestion should be TAGit!
+
+Project proposal was approved later that day.
