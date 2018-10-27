@@ -7,4 +7,4 @@ Constantina: Made front-end for "Join Game" page. Will helped retrieve the hints
 
 John-Nicholas:
 
-William:
+William: I set up a heroku cloud project allowing us to run a web service to this project I added a postgreSQL database. I then created a  a flask application with the require endpoints to successfully run a simple TAGit game. This was deployed on the cloud allowing Dina to use it in the app. I will also work on Scrum 1 Report and beginning to work on the Sprint 2 backlog.
